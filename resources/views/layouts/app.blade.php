@@ -8,25 +8,26 @@
 </head>
 <body>
     <header class="navbar" data-navbar>
-        <div class="container navbar-inner">
-            <a href="{{ route('home') }}" class="brand-mark"><strong>PELANGI LOLLYCANDY</strong></a>
+        <div class="container navbar-inner" style="justify-content:space-between;">
+            <a href="{{ route('home') }}" class="brand-mark" style="margin-right: auto;">
+                <img src="https://i.ibb.co.com/My9JrCNT/loggghh.png" alt="Pelangi Lollycandy" style="height: 65px; width: auto;">
+            </a>
             <nav data-nav-menu class="nav-menu">
-                <a class="{{ request()->routeIs('home') ? 'is-active' : '' }}" href="{{ route('home') }}">HOME</a>
-                <a href="{{ route('home') }}#about-brand">ABOUT US</a>
-                <a class="{{ request()->routeIs('products.*') ? 'is-active' : '' }}" href="{{ route('products.index') }}">PRODUCTS</a>
-                <a class="{{ request()->routeIs('contact.*') ? 'is-active' : '' }}" href="{{ route('contact.index') }}">CONTACT US</a>
+                <a class="btn nav-secondary {{ request()->routeIs('home') ? 'is-active' : '' }}" href="{{ route('home') }}">HOME</a>
+                <a class="btn nav-secondary" href="{{ route('home') }}#about-brand">ABOUT US</a>
+                <a class="btn nav-secondary {{ request()->routeIs('products.*') ? 'is-active' : '' }}" href="{{ route('products.index') }}">PRODUCTS</a>
+                <a class="btn nav-secondary {{ request()->routeIs('contact.*') ? 'is-active' : '' }}" href="{{ route('contact.index') }}">CONTACT US</a>
+                <a class="btn nav-secondary" href="{{ route('home') }}#marketplace-hub">MARKETPLACE</a>
             </nav>
-            <div class="nav-right">
-                <a href="{{ route('home') }}#marketplace-hub" class="btn btn-secondary" style="padding:.55rem 1rem;">Marketplace</a>
-                <button data-nav-toggle class="btn btn-outline-white nav-toggle">Menu</button>
-            </div>
         </div>
     </header>
     @if(session('success'))
         <div class="container" data-toast><div class="card">{{ session('success') }}</div></div>
     @endif
     @yield('content')
-    <a class="floating-wa btn btn-primary" href="#">WhatsApp</a>
+    <a class="floating-wa" href="#" aria-label="WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="30" height="30">
+    </a>
     <footer class="footer">© {{ now()->year }} Pelangi Lollycandy. All rights reserved.</footer>
 </body>
 </html>

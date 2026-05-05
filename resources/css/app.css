@@ -3,3 +3,25 @@
 @import './components.css';
 @import './pages.css';
 @import './responsive.css';
+
+
+@font-face {
+    font-family: 'Centra';
+    src: url("C:\\Users\\USER\\Documents\\GitHub\\pelangi-lollycandy-web\\resources\\fonts\\centra1b.otf") format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'gwenchana';
+    src: url("C:\\Users\\USER\\Documents\\GitHub\\pelangi-lollycandy-web\\resources\\fonts\\Gwenchana.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'matcha';
+    src: url("C:\\Users\\USER\\Documents\\GitHub\\pelangi-lollycandy-web\\resources\\fonts\\Matcha.otf") format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
